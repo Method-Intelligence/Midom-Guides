@@ -4,3 +4,19 @@ body{background:radial-gradient(ellipse at 35% 8%,#75c7ff 0%,#2876d0 36%,#10478e
 
 /* Clear hub actions and flexible category navigation. */
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px}.secondary{display:inline-flex;align-items:center;gap:16px;color:#fff;border:1px solid #b8e6ff;border-radius:10px;padding:12px 20px;text-decoration:none;font-weight:650}.secondary:hover{background:#fff;color:#083f8b}.hero-actions a{min-height:48px}.pathway-note{font-size:15px;margin:24px 0 0;color:#405674}nav{flex-wrap:wrap;justify-content:flex-end;gap:8px 22px}nav a{display:inline-flex;align-items:center;min-height:44px}header a:focus-visible,footer a:focus-visible,.hero a:focus-visible{outline-color:#b8e6ff}.secondary:focus-visible{outline-offset:5px}@media(max-width:700px){header nav{width:100%;justify-content:flex-start;gap:4px 18px;font-size:14px}.hero-actions{align-items:stretch}.hero-actions a{justify-content:center}.route-grid strong{font-size:17px}}
+
+/* Sky City scene */
+.sky-city-shell { margin: 0; background: #203a44; }
+.sky-city-shell .sky-city-embed { height: 100vh; height: 100dvh; }
+.sky-city-embed { position: relative; margin: 0; width: 100%; overflow: hidden; isolation: isolate; background: #203a44; }
+.sky-city-embed [data-sky-stage] { position: relative; width: 100%; height: 100%; aspect-ratio: 2.17; overflow: hidden; background: radial-gradient(ellipse at 17% 12%, #fff0c0, #bbbca4 43%, #557f8f 100%); }
+.sky-city-embed [data-sky-poster], .sky-city-embed [data-sky-canvas] { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.sky-city-embed [data-sky-poster] { z-index: 1; object-fit: cover; }
+.sky-city-embed [hidden] { display: none !important; }
+.sky-city-embed [data-sky-canvas] { touch-action: none; cursor: grab; }
+.sky-city-embed [data-sky-canvas].dragging { cursor: grabbing; }
+.sky-city-embed [data-sky-canvas].car-target { cursor: pointer; }
+.sky-city-embed [data-sky-canvas].following:not(.car-target) { touch-action: pan-y; cursor: default; }
+.sky-city-embed [data-sky-canvas]:focus-visible { outline: 2px solid #f7c979; outline-offset: -3px; }
+
+.midom-guides-visual { margin: 24px 0; border-radius: 14px; }
